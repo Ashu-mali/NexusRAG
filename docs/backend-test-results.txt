@@ -1,0 +1,8 @@
+Observed on the Windows Docker installation, 19 December 2026:
+................................................................ [100%]
+64 passed in 4.67s
+Live acceptance: 9 passed, 9 total (smoke checks, not a general accuracy benchmark).
+All four Compose services healthy.
+
+Source: final user-provided execution log for NexusRAG_Coverage_Update.ps1.
+See repair-report.md for measured per-case latency and scope.
